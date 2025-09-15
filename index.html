@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khushi Mittal - Portfolio</title>
+  <style>
+    :root {
+      --primary: #1976d2;
+      --secondary: #e3f2fd;
+      --accent: #ff7043;
+      --text: #222;
+      --bg: #f7fafd;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2rem 0 1rem 0;
+      text-align: center;
+    }
+    header img {
+      width: 110px;
+      border-radius: 50%;
+      border: 4px solid var(--secondary);
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 1.1rem;
+      letter-spacing: 0.7px;
+      margin-top: 0.7rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem 2rem;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 3px 18px rgba(40,60,100,0.09);
+    }
+    h2 {
+      color: var(--primary);
+      margin-top: 0;
+    }
+    .interests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-bottom: 1.4rem;
+    }
+    .interest {
+      background: var(--secondary);
+      padding: 0.6rem 1.2rem;
+      border-radius: 10px;
+      font-weight: 500;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .project {
+      background: var(--secondary);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 1px 7px rgba(40,60,100,0.06);
+    }
+    .project h3 {
+      margin: 0 0 0.4rem 0;
+      color: var(--accent);
+      font-size: 1.15rem;
+    }
+    .socials {
+      display: flex;
+      gap: 1.2rem;
+      margin-top: 1.2rem;
+      flex-wrap: wrap;
+    }
+    .socials a {
+      color: var(--primary);
+      background: var(--secondary);
+      padding: 0.6rem 1.2rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .socials a:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+    @media (max-width: 600px) {
+      section {
+        padding: 1rem 0.4rem;
+      }
+      .projects {
+        grid-template-columns: 1fr;
+      }
+      .interests {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Update the image src to your own profile photo if desired -->
+    <img src="https://avatars.githubusercontent.com/u/125530654?v=4" alt="Khushi Mittal photo" />
+    <h1>Khushi Mittal</h1>
+    <p>Web Developer | Student | Tech Enthusiast</p>
+  </header>
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Hi! I'm Khushi Mittal. I love building web applications, learning new technologies, and solving real-world problems through code. I enjoy collaborating on open-source projects and sharing knowledge with the developer community.
+    </p>
+  </section>
+  <section>
+    <h2>My Interests</h2>
+    <div class="interests">
+      <div class="interest">Web Development</div>
+      <div class="interest">UI/UX Design</div>
+      <div class="interest">Open Source</div>
+      <div class="interest">Machine Learning</div>
+      <div class="interest">Photography</div>
+      <div class="interest">Reading</div>
+    </div>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Weather App</h3>
+        <p>A responsive weather app using OpenWeatherMap API. Shows current weather info for any city.</p>
+        <a href="https://github.com/khushimittal1209-afk/weather-app" target="_blank">GitHub Repo</a>
+      </div>
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>This personal website to showcase my work, interests, and connect with me online.</p>
+        <a href="https://github.com/khushimittal1209-afk/portfolio" target="_blank">GitHub Repo</a>
+      </div>
+      <div class="project">
+        <h3>Task Manager</h3>
+        <p>A simple task management tool built with React and Firebase to boost productivity.</p>
+        <a href="#" target="_blank">GitHub Repo</a>
+      </div>
+      <!-- Add more projects as needed -->
+    </div>
+  </section>
+  <section>
+    <h2>Connect With Me</h2>
+    <div class="socials">
+      <a href="https://github.com/khushimittal1209-afk" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/khushi-mittal" target="_blank">LinkedIn</a>
+      <a href="mailto:khushi@email.com">Email</a>
+      <a href="https://twitter.com/khushi_mittal" target="_blank">Twitter</a>
+      <!-- Add more social profiles if desired -->
+    </div>
+  </section>
+</body>
+</html>
